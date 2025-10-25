@@ -1,0 +1,38 @@
+.testimony-wrapper {
+  padding: clamp(20px, 5vw, 50px) clamp(15px, 8vw, 150px);
+}
+
+.testimony-heading {
+  font-size: clamp(24px, 4vw, 30px);
+  font-weight: bold;
+}
+
+.testimony-subheading {
+  font-size: clamp(10px, 2vw, 12px);
+  line-height: 1.6;
+}
+
+.client-content-wrapper {
+  padding-top: 20px;
+}
+
+.client-content {
+  font-size: clamp(12px, 2vw, 14px);
+  line-height: 1.6;
+}
+
+.client-name {
+  font-size: clamp(14px, 2.5vw, 18px);
+  font-weight: bold;
+}
+
+.div {
+  font-size: clamp(12px, 2vw, 14px);
+  color: gray;
+}
+
+.prev-button,
+.next-button {
+  font-size: clamp(12px, 2vw, 14px);
+}
+

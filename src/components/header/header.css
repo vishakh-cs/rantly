@@ -1,0 +1,68 @@
+.button {
+  display: flex;
+  gap: 10px;
+}
+
+.btn1 {
+  border-radius: 46px;
+  border: 1px solid rgb(55, 53, 53);
+  width: 120px;
+  height: 35px;
+  background-color: transparent;
+  text-decoration: none;
+  color: #000000;
+}
+
+.btn1:hover {
+  background-color: #cfc9c955 !important;
+}
+
+.logo,
+.white_logo {
+  width: 180px;
+  height: auto;
+  cursor: pointer;
+  display: flex;
+}
+
+
+.navbar-brand {
+  display: flex;
+  align-items: center;
+}
+
+.image-icon img {
+  width: 24px;
+  height: auto;
+  cursor: pointer !important;
+}
+
+.btn1.active {
+  color: #000000 !important;
+  background-color: white !important;
+  text-decoration: none;
+}
+
+.header.light .btn1.active {
+  background-color: black !important;
+  color: white !important;
+}
+
+.header.navbar {
+  padding-top: 1.5rem;
+}
+
+@media (max-width: 768px) {
+
+
+  .navbar-nav {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start !important;
+  }
+
+  .btn1 {
+    border: none;
+    padding: 0;
+  }
+}

@@ -1,0 +1,14 @@
+<svg width="247" height="391" viewBox="0 0 247 391" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g clip-path="url(#bgblur_0_283_1364_clip_path)" data-figma-skip-parse="true"><foreignObject x="-41.5" y="-41.5" width="330" height="474"><div xmlns="http://www.w3.org/1999/xhtml" style="backdrop-filter:blur(21px);height:100%;width:100%"></div></foreignObject></g><rect data-figma-bg-blur-radius="42" x="2.25" y="2.25" width="242.5" height="386.5" rx="41.75" fill="url(#paint0_radial_283_1364)" stroke="url(#paint1_radial_283_1364)" stroke-width="3.5"/>
+<defs>
+<clipPath id="bgblur_0_283_1364_clip_path"><rect x="2.25" y="2.25" width="242.5" height="386.5" rx="41.75"/>
+</clipPath><radialGradient id="paint0_radial_283_1364" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(8.66342 17.7331) rotate(57.6008) scale(437.346 731.439)">
+<stop stop-color="white" stop-opacity="0.4"/>
+<stop offset="1" stop-color="white" stop-opacity="0"/>
+</radialGradient>
+<radialGradient id="paint1_radial_283_1364" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(4.00001 14.6813) rotate(57.3027) scale(442.428 747.563)">
+<stop stop-color="white"/>
+<stop offset="1" stop-color="white"/>
+</radialGradient>
+</defs>
+</svg>

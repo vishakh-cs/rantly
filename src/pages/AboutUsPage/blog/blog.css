@@ -1,0 +1,44 @@
+.blog-wrapper {
+  padding: clamp(20px, 5vw, 50px) clamp(15px, 8vw, 150px);
+}
+
+.blog-img img {
+  width: clamp(200px, 40vw, 340px);
+  height: auto;
+}
+
+.blog-header {
+  font-size: clamp(20px, 4vw, 25px);
+  font-weight: 700;
+}
+
+.sub-heading {
+  font-size: clamp(16px, 2.5vw, 20px);
+}
+
+.blog-content {
+  font-size: clamp(10px, 2vw, 11px);
+}
+
+.btn-read {
+  border-radius: 12px;
+  border-color: red !important;
+  color: red;
+  background-color: black;
+  width: clamp(120px, 30vw, 148px);
+  height: auto;
+  font-size: clamp(12px, 2vw, 14px);
+}
+
+.btn-read i {
+  font-size: clamp(12px, 2vw, 14px);
+}
+
+.header-heading {
+  font-size: clamp(16px, 3vw, 20px);
+}
+
+.header-content {
+  font-size: clamp(10px, 2vw, 11px);
+}
+

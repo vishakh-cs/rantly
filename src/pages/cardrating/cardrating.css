@@ -1,0 +1,51 @@
+.card-wrappers {
+  padding: clamp(10px, 2vw, 20px) 0;
+  width: 100%;
+}
+
+.card-images {
+  background-image: url(../../assets/images/cardbackground.png);
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+  padding: clamp(20px, 4vw, 31px) clamp(50px, 15vw, 164px);
+  width: 100%;
+  display: flex;
+  justify-content: center;
+}
+
+.card {
+  width: clamp(250px, 20vw, 300px);
+  height: clamp(200px, 20vw, 200px);
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  /* background: linear-gradient(
+    158deg,
+    rgb(255 86 100 / 34%) 0%,
+    rgba(255, 255, 255, 1) 41%,
+    rgb(78 195 219 / 22%) 100%
+  ); */
+}
+
+/* .star-image {
+  width: clamp(100px, 10vw, 137px) !important;
+  height: auto;
+  object-fit: contain;
+} */
+.star-color {
+  color: black !important;
+}
+.date {
+  color: white;
+}
+.card .name-heading {
+  font-size: clamp(18px, 2vw, 22px);
+  font-weight: 500;
+}
+
+.card .name-content {
+  font-size: clamp(14px, 1.5vw, 16px);
+}
+
+

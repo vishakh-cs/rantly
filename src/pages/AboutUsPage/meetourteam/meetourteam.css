@@ -1,0 +1,65 @@
+.meetourteam-wrapper {
+  padding: clamp(20px, 5vw, 50px) clamp(20px, 10vw, 150px);
+  text-align: center;
+}
+
+.meetourteam-heading {
+  font-size: clamp(20px, 3vw, 30px);
+  font-weight: bold;
+}
+
+.meetourteam-subheading {
+  font-size: clamp(10px, 1.2vw, 16px);
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.team-swiper-container {
+  margin-top: 30px;
+  max-width: 100%;
+  overflow: hidden;
+}
+
+.team-card {
+  background: none;
+  text-align: center;
+  padding: clamp(10px, 2vw, 20px);
+  box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.1);
+  border-radius: 10px;
+  transition: transform 0.3s ease-in-out;
+}
+
+.team-card:hover {
+  transform: scale(1.05);
+}
+
+.team-image img {
+  width: clamp(100px, 12vw, 160px);
+  height: auto;
+  border-radius: 50%;
+}
+
+.team-name {
+  font-size: clamp(14px, 1.5vw, 18px);
+  font-weight: bold;
+  margin-top: 10px;
+}
+
+.team-designation {
+  font-size: clamp(12px, 1.2vw, 16px);
+  color: gray;
+}
+
+.swiper-slide {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: none; /* Remove dark background */
+}
+
+/* Ensure Swiper is responsive */
+@media (max-width: 768px) {
+  .swiper {
+    padding: 0 20px;
+  }
+}

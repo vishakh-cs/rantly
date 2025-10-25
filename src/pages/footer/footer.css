@@ -1,0 +1,104 @@
+.footer-image {
+  /* background-image: url(../../assets/images/footer.png); */
+  background-image: url("../../assets/images/footer_bg_light.png");
+  background-size: cover;
+  background-repeat: no-repeat;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  /* background-color: #ebe3e34f; */
+  padding: 75px;
+}
+@media (max-width: 768px) {
+  .footer-image {
+    padding: 20px;
+  }
+}
+
+.footer-logo img {
+  width: 100px;
+  height: auto;
+  display: none;
+}
+
+.logo-white {
+  display: block !important;
+}
+
+.dark-mode .logo-black {
+  display: block !important;
+}
+
+.dark-mode .logo-white {
+  display: none !important;
+}
+
+.dark-mode .footer-image {
+  display: block;
+  background-image: url("../../assets/images/footer_bg_dark.png") !important;
+  padding: 75px;
+  background-size: cover;
+  background-repeat: no-repeat;
+}
+
+.address-white {
+  margin-left: 878px !important;
+  margin-top: -155px !important;
+  color: black !important;
+  font-size: clamp(16px, 2vw, 16px);
+}
+
+.footer-content {
+  width: 100%;
+  max-width: 1200px;
+  /* Ensures content does not stretch too wide */
+  font-size: 18px;
+  display: flex;
+  justify-content: space-between;
+  /* Ensures columns are evenly spaced */
+}
+
+.icons {
+  display: flex;
+  gap: 20px;
+}
+
+.icon-wrapper {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.icons i {
+  color: white;
+  background-color: #00c1a1 !important;
+  border-radius: 10px !important;
+  width: 31px !important;
+  height: 31px !important;
+  /* Ensure it's a square */
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  font-size: 16px !important;
+  /* Adjust icon size if needed */
+}
+
+.address {
+  font-size: 17px !important;
+}
+.terms{
+  cursor: pointer;
+
+}
+.terms:hover{
+  text-decoration: underline;
+}
+
+@media (max-width: 768px) {
+  .address-white {
+    margin-left: 30px !important;
+    margin-top: 41px !important;
+    font-size: 12px;
+  }
+}

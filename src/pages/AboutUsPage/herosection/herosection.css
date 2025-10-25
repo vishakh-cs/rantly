@@ -1,0 +1,40 @@
+.hero-wrapper {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  padding: clamp(1rem, 5%, 3rem) clamp(1rem, 10%, 16rem);
+  gap: clamp(0.5rem, 2vw, 2rem);
+  text-align: center;
+  padding: 50px 150px;
+}
+
+.hero-title {
+  font-size: clamp(1rem, 2.5vw, 0.5rem);
+  line-height: 1.5;
+  color: black;
+  margin-top: clamp(0.5rem, 2vw, 1rem);
+  text-align: left;
+}
+
+.hero-img img {
+  width: clamp(125px, 20vw, 261px);
+  height: clamp(15vh, 25vw, 30vh);
+  object-fit: cover;
+  object-position: center;
+  position: relative;
+  z-index: 1;
+}
+
+/* Ensure proper layout adjustment for smaller screens */
+@media (max-width: 768px) {
+  .hero-wrapper {
+    padding: 1rem;
+  }
+  .row {
+    flex-direction: column-reverse;
+  }
+  .hero-title {
+    text-align: left;
+  }
+}

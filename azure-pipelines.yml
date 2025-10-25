@@ -1,0 +1,62 @@
+trigger:
+  - main  # Change to the branch you want to trigger
+
+pool:
+  vmImage: 'ubuntu-latest'
+
+variables:
+  - name: System.Debug
+    value: true  # Enable debug logging
+  - group: New variable group 17-Mar  # Link the variable group
+
+
+steps:
+  - task: NodeTool@0
+    inputs:
+      versionSpec: '20.x'  # Specify Node.js version
+    displayName: 'Install Node.js'
+
+  - script: |
+      echo "Debug: Checking Node.js version"
+      node -v  # Display Node.js version
+      echo "Debug: Checking npm version"
+      npm -v   # Display npm version
+      echo "Debug: Starting npm install"
+      npm install
+      echo "Debug: Starting npm build"
+      npm run build
+    displayName: 'Install Dependencies and Build'
+    
+  - script: |
+      echo "Debug: Injecting environment variables into index.html"
+      sed -i "s|%VITE_ADMIN_USER_IDS%|$(VITE_ADMIN_USER_IDS)|g" dist/index.html
+    displayName: 'Replace Environment Variables'
+
+  - script: |
+      echo "Debug: Listing dist folder contents"
+      ls -R dist || echo "Debug: dist folder is empty or missing"
+    displayName: 'Validate Build Output'
+
+  - task: ArchiveFiles@2
+    inputs:
+      rootFolderOrFile: 'dist'
+      includeRootFolder: false
+      archiveType: 'zip'
+      archiveFile: '$(Build.ArtifactStagingDirectory)/build.zip'
+      replaceExistingArchive: true
+    displayName: 'Archive Build Output'
+    
+
+  - script: |
+      echo "Debug: Listing build artifact staging directory contents"
+      ls -R $(Build.ArtifactStagingDirectory)
+    displayName: 'Validate Archived Files'
+
+  - task: AzureWebApp@1
+    inputs:
+      azureSubscription: 'Rantly-Devops'  # Replace with your Azure service connection name
+      appName: 'rantly-prod-ui'  # Replace with your Azure Web App name
+      package: '$(Build.ArtifactStagingDirectory)/build.zip'
+      deploymentMethod: 'zipDeploy'
+      appType: 'webAppLinux'
+    displayName: 'Deploy to Azure Web App'

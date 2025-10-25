@@ -1,0 +1,41 @@
+.chat-wrapper {
+  background-image: url("../../assets/images/chat-background.svg");
+  background-size: cover;
+  background-repeat: no-repeat;
+  height: 150vh;
+  /* display: flex;
+  align-items: center;
+  justify-content: center; */
+}
+.chat-heading {
+  width: 159.6px;
+  height: 33px;
+  left: 1451.7px;
+  top: 452.5px;
+  color: #595959;
+  font-family: "Inter";
+  font-style: normal;
+  font-weight: 400;
+  font-size: 46px;
+}
+
+
+.chat-toilimage img {
+  max-width: 400px;
+  height: auto;
+}
+.chat-heading {
+  font-size: 46px;
+  color: #595959;
+  margin-top: 135px;
+}
+
+.input-text {
+  border-radius: 18px;
+  margin-left: 735px;
+  margin-top: -105px;
+  width: 607px;
+  height: 153px;
+  background: transparent !important;
+  /* background-image: url("../../assets/images/chat-background.svg"); */
+}

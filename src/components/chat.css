@@ -1,0 +1,155 @@
+.chat-toilimage img {
+  max-width: 280px;
+  height: auto;
+  margin-left: -93px;
+}
+.chat-heading {
+  font-size: 42px;
+  color: #595959;
+  margin-top: 35px;
+}
+
+.chat-container {
+  width: 1166px;
+  margin-left: -4px;
+}
+
+.chat-background ul {
+  height: 500px;
+  overflow-y: scroll;
+}
+.chat-background {
+  overflow-y: auto !important;
+  scrollbar-width: none !important;
+  -ms-overflow-style: none;
+  overflow-y: hidden !important;
+}
+
+.chat-background ::-webkit-scrollbar {
+  display: none !important;
+}
+
+@media (max-width: 768px) {
+  .chat-toilimage img {
+    max-width: 180px;
+    height: auto;
+    margin-left: -5px;
+    margin-top: -49px;
+  }
+
+  .chat-heading {
+    font-size: 23px;
+    margin-top: 83px;
+  }
+}
+
+/* responsive jsx */
+
+.input-box {
+  position: relative;
+  width: 100%;
+}
+.large-input {
+  position: absolute;
+  border-radius: 18px;
+  right: 0;
+  left: 50%;
+  border-radius: 18px;
+  height: 153px;
+  color: black;
+  background: #cfc4c48f !important;
+}
+
+.small-input {
+  border-radius: 18px;
+  width: 100%;
+  height: 100px;
+  color: black;
+  background-color: white !important;
+  padding-right: 50px;
+  position: relative;
+  bottom: -117px;
+}
+
+.send-icon-small {
+  position: absolute;
+  right: 20px;
+  transform: translateY(-50%);
+  color: black;
+  bottom: -120px;
+  cursor: pointer;
+  transition: transform 0.2s ease-in-out;
+  font-size: 24px;
+}
+.send-icon-large {
+  position: absolute;
+  right: 20px;
+  color: #cbc2c2;
+  background-color: white !important;
+  border-radius: 26%;
+  width: 38px !important;
+  height: 32px;
+  padding: 7px;
+  bottom: -133px;
+  cursor: pointer;
+  transition: transform 0.2s ease-in-out;
+  font-size: 24px;
+}
+.emoji-icon {
+  position: absolute;
+  right: 20px;
+  margin-right: 32px;
+  transform: translateY(-50%);
+  color: black;
+  cursor: pointer;
+  transition: transform 0.2s ease-in-out;
+  font-size: 24px;
+  bottom: -120px;
+}
+.emoji-picker-container {
+  position: absolute;
+  bottom: -75px;
+  right: 10px;
+  z-index: 1000;
+  background: white;
+  border-radius: 10px;
+  box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.2);
+}
+.chat-hi-image {
+  position: absolute;
+  top: 50%;
+  right: 0;
+}
+.chat-toilimage {
+  display: inline-block;
+}
+.package-btn {
+  border: 2px solid #ccc;
+  border-radius: 10px;
+  background-color: #f8f9fa;
+  width: 120px;
+  height: 100px;
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+/* Target the dialog header */
+.centered-dialog-header .p-dialog-header {
+  justify-content: center !important;
+  text-align: center;
+}
+
+@media (max-width: 992px) {
+  .large-input {
+    left: 0 !important;
+  }
+  .chat-toilimage img {
+    max-width: 200px;
+  }
+  .chat-hi-image {
+    img {
+      max-width: 100%;
+    }
+    position: relative;
+    height: auto;
+  }
+}

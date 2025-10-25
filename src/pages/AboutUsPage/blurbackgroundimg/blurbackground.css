@@ -1,0 +1,20 @@
+.img-wrapper {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+  padding: 50px 150px;
+}
+.imgblur {
+  margin-top: 200px;
+}
+@media (max-width: 768px) {
+  .imgblur {
+    margin-top: 0px;
+    width: 140px;
+  }
+  .imgblur1 {
+    width: 140px;
+  }
+}

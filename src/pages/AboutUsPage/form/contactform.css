@@ -1,0 +1,125 @@
+
+
+/* General wrapper */
+.contact-wrapper {
+  padding: clamp(20px, 5vw, 50px) clamp(30px, 10vw, 150px); /* Responsive padding */
+  color: #333;
+}
+
+/* Header styling */
+.contact-header {
+  font-size: clamp(20px, 5vw, 30px); /* Responsive font size */
+  font-weight: bold;
+  color: white;
+}
+
+/* Content text styling */
+.contact-content {
+  font-size: clamp(12px, 2vw, 14px); /* Responsive font size */
+  margin-top: 10px;
+  color: white;
+}
+
+/* Form input styling */
+.form-control {
+  border: none;
+  border-radius: 0;
+  background: transparent;
+  color: white;
+  font-size: clamp(14px, 2vw, 16px); /* Responsive font size */
+  padding: clamp(8px, 2vw, 10px) 0; /* Responsive padding */
+  width: 100%;
+  outline: none;
+}
+
+/* Custom input placeholder */
+.custom-input::placeholder {
+  color: white;
+  font-size: clamp(12px, 2vw, 14px); /* Responsive placeholder font size */
+}
+
+/* Custom textarea styling */
+.custom-textarea {
+  border: none;
+  border-radius: 0;
+  background: transparent;
+  color: white;
+  font-size: clamp(14px, 2vw, 16px); /* Responsive font size */
+  padding: clamp(8px, 2vw, 10px);
+  width: 100%;
+  outline: none;
+  resize: none;
+}
+
+/* Custom textarea placeholder */
+.custom-textarea::placeholder {
+  color: white;
+  font-size: clamp(12px, 2vw, 14px); /* Responsive placeholder font size */
+}
+
+/* Horizontal line between input fields */
+.white-line {
+  border: none;
+  border-top: 1px solid white;
+  margin: clamp(8px, 2vw, 10px) 0; /* Responsive margin */
+}
+
+/* Button styling */
+.btn-send {
+  border-color: red !important;
+  color: red;
+  background-color: black;
+  font-size: clamp(14px, 2vw, 16px); 
+  padding: clamp(8px, 2vw, 12px) clamp(20px, 4vw, 30px); 
+  border: none;
+  border-radius: 22px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+  width: clamp(150px, 40vw, 300px);
+}
+
+.btn-read i {
+  margin-left: 10px;
+  color: white;
+}
+
+
+
+/* Responsive grid for form layout */
+
+
+/* Media query for mobile devices */
+@media (max-width: 768px) {
+  .contact-wrapper {
+    padding: 20px 20px; /* Adjust padding for smaller screens */
+  }
+
+  .contact-header {
+    font-size: clamp(
+      18px,
+      6vw,
+      24px
+    ); /* Adjust font size for smaller screens */
+  }
+
+  .contact-content {
+    font-size: clamp(12px, 3vw, 14px); /* Adjust font size */
+  }
+
+  .form-control {
+    font-size: clamp(12px, 3vw, 14px); /* Adjust font size */
+    padding: clamp(6px, 2vw, 8px) 0; /* Adjust padding */
+  }
+
+  .white-line {
+    margin: clamp(6px, 1.5vw, 8px) 0; /* Adjust margin */
+  }
+
+  .btn-read {
+    font-size: clamp(12px, 4vw, 14px); /* Adjust font size */
+    padding: clamp(8px, 2vw, 10px) clamp(20px, 4vw, 25px); /* Adjust padding */
+  }
+}
